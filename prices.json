@@ -1,6 +1,6 @@
 {
  "source": "This week's store ads (via Flipp)",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "zip": "84101",
  "place": "Salt Lake City, UT 84101",
  "stores": [
@@ -20,11 +20,6 @@
    "color": "#d50032"
   },
   {
-   "id": "sams",
-   "name": "Sam's Club",
-   "color": "#0067a0"
-  },
-  {
    "id": "target",
    "name": "Target",
    "color": "#cc0000"
@@ -40,19 +35,24 @@
    "color": "#059669"
   },
   {
+   "id": "sprouts",
+   "name": "Sprouts",
+   "color": "#3f8f4f"
+  },
+  {
    "id": "lucky",
    "name": "Lucky",
+   "color": "#dc2626"
+  },
+  {
+   "id": "familydollar",
+   "name": "Family Dollar",
    "color": "#dc2626"
   },
   {
    "id": "smiths",
    "name": "Smith's",
    "color": "#0b5ed7"
-  },
-  {
-   "id": "familydollar",
-   "name": "Family Dollar",
-   "color": "#dc2626"
   },
   {
    "id": "albertsons",
@@ -63,11 +63,6 @@
    "id": "restaurant-depot",
    "name": "Restaurant Depot",
    "color": "#15803d"
-  },
-  {
-   "id": "sprouts",
-   "name": "Sprouts",
-   "color": "#3f8f4f"
   },
   {
    "id": "dans",
@@ -10811,97 +10806,6 @@
    "term": "pepper",
    "validTo": "2026-12-31",
    "category": "Other",
-   "unitQty": null,
-   "unitName": null
-  },
-  {
-   "id": "1eq9r84",
-   "name": "Braun Series 7 7189cc Electric Razor Shaver Kit for Men",
-   "brand": "Braun",
-   "price": 109.98,
-   "store": "sams",
-   "kind": "ad",
-   "term": "razor",
-   "validTo": "2026-12-02",
-   "category": "Household",
-   "unitQty": null,
-   "unitName": null
-  },
-  {
-   "id": "1nq2zg6",
-   "name": "Braun Silk-épil Series 7 Epilator, Woman's Electric Razor Shaver Kit",
-   "brand": "Braun",
-   "price": 74.99,
-   "store": "sams",
-   "kind": "ad",
-   "term": "razor",
-   "validTo": "2026-12-02",
-   "category": "Household",
-   "unitQty": null,
-   "unitName": null
-  },
-  {
-   "id": "1kkvj7l",
-   "name": "Champion Lands' End Boys' Novelty Sweater",
-   "brand": "Champion",
-   "price": 11.98,
-   "store": "sams",
-   "kind": "ad",
-   "term": "novelty",
-   "validTo": "2026-12-02",
-   "category": "Frozen",
-   "unitQty": null,
-   "unitName": null
-  },
-  {
-   "id": "xv1ra4",
-   "name": "Member's Mark 4-Piece Stoneware Reactive Pasta Bowl Set",
-   "brand": "Member's Mark",
-   "price": 14.88,
-   "store": "sams",
-   "kind": "ad",
-   "term": "pasta",
-   "validTo": "2026-12-02",
-   "category": "Pantry",
-   "unitQty": null,
-   "unitName": null
-  },
-  {
-   "id": "13fh3ii",
-   "name": "Waterford Lismore Essence Champagne Saucer, 9oz, Set of 2",
-   "brand": "Waterford",
-   "price": 124.98,
-   "store": "sams",
-   "kind": "ad",
-   "term": "",
-   "validTo": "2026-12-02",
-   "category": "Beverages",
-   "unitQty": 9,
-   "unitName": "oz"
-  },
-  {
-   "id": "1mwptnv",
-   "name": "Waterford Love Forever Toasting Flutes, 7 oz, Set of 2",
-   "brand": "Waterford",
-   "price": 124.98,
-   "store": "sams",
-   "kind": "ad",
-   "term": "",
-   "validTo": "2026-12-02",
-   "category": "Beverages",
-   "unitQty": 7,
-   "unitName": "oz"
-  },
-  {
-   "id": "12baxq6",
-   "name": "YouCopia Under Sink Trash Bag & Dishwasher Pod Organizer 2-in-1",
-   "brand": "YouCopia",
-   "price": 24.98,
-   "store": "sams",
-   "kind": "ad",
-   "term": "dishwasher",
-   "validTo": "2026-12-02",
-   "category": "Household",
    "unitQty": null,
    "unitName": null
   },
