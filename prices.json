@@ -1,6 +1,6 @@
 {
  "source": "This week's store ads (via Flipp)",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "zip": "84101",
  "place": "Salt Lake City, UT 84101",
  "stores": [
@@ -18,6 +18,11 @@
    "id": "dans",
    "name": "Dan's Fresh Market",
    "color": "#0d9488"
+  },
+  {
+   "id": "reams",
+   "name": "Reams",
+   "color": "#7c3aed"
   },
   {
    "id": "maceys",
@@ -38,11 +43,6 @@
    "id": "dollargeneral",
    "name": "Dollar General",
    "color": "#ca8a04"
-  },
-  {
-   "id": "reams",
-   "name": "Reams",
-   "color": "#7c3aed"
   },
   {
    "id": "restaurant-depot",
@@ -9206,19 +9206,6 @@
    "unitName": "oz"
   },
   {
-   "id": "1qxooha",
-   "name": "Food Club 14-15 Oz. Assorted Canned Beans & Corn",
-   "brand": "Food Club",
-   "price": 0.69,
-   "store": "reams",
-   "kind": "ad",
-   "term": "corn",
-   "validTo": "2026-12-28",
-   "category": "Pantry",
-   "unitQty": 15,
-   "unitName": "oz"
-  },
-  {
    "id": "5173qh",
    "name": "Food Club 2 lb. Powdered or Brown Sugar",
    "brand": "Food Club",
@@ -9308,6 +9295,19 @@
    "category": "Dairy & Eggs",
    "unitQty": 8,
    "unitName": "oz"
+  },
+  {
+   "id": "8uop9b",
+   "name": "Food Club Assorted Canned Beans & Corn",
+   "brand": "Food Club",
+   "price": 0.69,
+   "store": "reams",
+   "kind": "ad",
+   "term": "corn",
+   "validTo": "2026-12-28",
+   "category": "Pantry",
+   "unitQty": null,
+   "unitName": null
   },
   {
    "id": "1lr37l1",
