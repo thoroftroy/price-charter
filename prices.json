@@ -1,9 +1,14 @@
 {
  "source": "This week's store ads (via Flipp)",
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "zip": "84101",
  "place": "Salt Lake City, UT 84101",
  "stores": [
+  {
+   "id": "reams",
+   "name": "Reams",
+   "color": "#7c3aed"
+  },
   {
    "id": "familydollar",
    "name": "Family Dollar",
@@ -53,11 +58,6 @@
    "id": "dollargeneral",
    "name": "Dollar General",
    "color": "#ca8a04"
-  },
-  {
-   "id": "reams",
-   "name": "Reams",
-   "color": "#7c3aed"
   },
   {
    "id": "smiths",
